@@ -1,5 +1,9 @@
 # GrantBudget
 
+## 0.1.2
+
+Open the plugin from a new right sidebar tab in DeepSeek Harness. Fix the blocked desktop panel and link the practice files.
+
 ## 0.1.1
 
 Grant Budget & Justification: Build a research budget, reconcile partner transfers and check the justification against line items. Export Excel, Word and HTML reports locally.

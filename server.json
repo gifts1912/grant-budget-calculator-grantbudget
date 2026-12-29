@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/grantbudget",
   "title": "Grant Budget & Justification · GrantBudget",
   "description": "Grant Budget & Justification — Calculate budget lines",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/grantbudget.html",
   "repository": {
     "url": "https://github.com/gifts1912/grant-budget-calculator-grantbudget",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "grant-budget-calculator-grantbudget-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
