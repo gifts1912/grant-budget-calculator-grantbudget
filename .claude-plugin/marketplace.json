@@ -1,0 +1,22 @@
+{
+  "name": "grantbudget-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "grantbudget",
+      "version": "0.1.1",
+      "description": "Grant Budget & Justification: Build a research budget, reconcile partner transfers and check the justification against line items. Export Excel, Word and HTML reports locally.",
+      "author": {
+        "name": "Zhiyuan Vision",
+        "email": "contact@zhiyuanv.com"
+      },
+      "homepage": "https://zhiyuanv.com/grantbudget.html",
+      "license": "SEE LICENSE IN LICENSE.md",
+      "repository": "https://github.com/gifts1912/grant-budget-calculator-grantbudget",
+      "source": "./packages/agent"
+    }
+  ]
+}

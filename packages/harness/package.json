@@ -1,0 +1,92 @@
+{
+  "name": "dsh-grant-budget-calculator-grantbudget",
+  "version": "0.1.1",
+  "description": "Grant Budget & Justification: Build a research budget, reconcile partner transfers and check the justification against line items. Export Excel, Word and HTML reports locally.",
+  "homepage": "https://zhiyuanv.com/grantbudget.html",
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/grant-budget-calculator-grantbudget.git"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "Grant Budget",
+    "科研经费预算",
+    "grant",
+    "budget",
+    "grantbudget",
+    "经费预算",
+    "预算编制",
+    "科研经费",
+    "基金预算",
+    "项目预算",
+    "预算说明",
+    "预算核算",
+    "经费测算",
+    "预算表",
+    "grant budget",
+    "research budget",
+    "budget calculator",
+    "budget justification",
+    "funding budget",
+    "project budget",
+    "budget planning",
+    "budget spreadsheet",
+    "budget breakdown",
+    "budget-calculator",
+    "research-budget",
+    "grant-writing",
+    "budget-planning",
+    "budget-justification",
+    "excel",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp",
+    "mcp-server",
+    "vscode",
+    "claude-code",
+    "cursor",
+    "codex",
+    "local-first"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "LICENSE.md",
+    "icon.png",
+    "host.js",
+    "client.js",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
