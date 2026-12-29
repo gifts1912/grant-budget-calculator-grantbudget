@@ -6,6 +6,16 @@ Grant Budget & Justification: Build a research budget, reconcile partner transfe
 
 ![Grant Budget & Justification · GrantBudget — local example with English captions](https://www.zhiyuanv.com/gifs/demo-grantbudget-en.gif)
 
+## Try it in DeepSeek Harness
+
+The example adds CNY 320,000 in direct costs to 20,000 from other sources for a total of 340,000.
+
+[See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-grantbudget-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=grantbudget) · [Grant applications](https://www.zhiyuanv.com/en/deepseek-harness-funding-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=grantbudget) · [Practice files](https://www.zhiyuanv.com/assets/harness/grantbudget-example.zip)
+
+示例直接费用 32 万元，其他来源 2 万元，合计 34 万元。
+
+[操作教程](https://www.zhiyuanv.com/deepseek-harness-grantbudget-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=grantbudget) · [科研项目申报](https://www.zhiyuanv.com/deepseek-harness-funding-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=grantbudget) · [练习包](https://www.zhiyuanv.com/assets/harness/grantbudget-example.zip)
+
 ## Install
 
 For DeepSeek Harness Web, run this in a terminal, then restart the host.
