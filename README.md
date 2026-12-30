@@ -178,3 +178,10 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+## Pro annual pass · Pro 年会员
+
+免费预览。显示项目总额、所有科目小计和未平金额。展开 1 个科目的明细及测算说明。Pro 可查看其余科目明细、合作单位分表、完整说明或导出 Excel、Word。 **¥39.9/年**，仅本插件有效，到期不自动续费。在插件面板开通或恢复，受限宿主只提供恢复入口。
+
+Review totals and one category free. Pro includes all details, partner tables and exports. **CNY 39.9/year** for GrantBudget only. No automatic renewal. Open the plugin panel to purchase or restore access. Some hosts support restoration only.
